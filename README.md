@@ -1,12 +1,8 @@
 # 🏛️ MUNICIPIO DE GENERAL LA MADRID
 
-\<h3 align="center">
-&#x20; ÁREA DE INFORMÁTICA
-\</h3>
+\<h3 align="center">   ÁREA DE INFORMÁTICA \</h3>
 
-\<p align="center">
-&#x20; \<strong>Modernización · Innovación · Desarrollo\</strong>
-\</p>
+\<p align="center">   \<strong>Modernización · Innovación · Desarrollo\</strong> \</p>
 
 \<p align="center">   Hacia un municipio más ágil, moderno y eficiente. \</p>
 
@@ -18,15 +14,15 @@
 
 Entendemos la tecnología como un puente para acercar el Estado a los vecinos de forma simple y transparente.
 
-Promovemos el trabajo colaborativo, la mejora continua, y el desarrollo de soluciones que aporten valor a la comunidad.
+Promovemos el trabajo colaborativo, la mejora continua y el desarrollo de soluciones que aporten valor a la comunidad.
 
 ---
 
 \<p align="center">
 &#x20; \<strong>🏛️ MUNICIPIO DE GENERAL LA MADRID\</strong>
-&#x20; \<br/>
+&#x20; \<br>
 &#x20; Área de Informática
-&#x20; \<br/>\<br/>
+&#x20; \<br>\<br>
 &#x20; \<em>Modernizando General La Madrid.\</em>
 \</p>
 
