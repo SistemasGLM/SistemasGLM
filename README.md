@@ -18,9 +18,9 @@
   🤝 Modernizando
 </h3>
 
-Entendemos la tecnología como un puente para acercar el Estado a los vecinos de forma simple y transparente.
+<p align="center">   <strong>Entendemos la tecnología como un puente para acercar el Estado a los vecinos de forma simple y transparente.</strong> </p>
 
-Promovemos el trabajo colaborativo, la mejora continua y el desarrollo de soluciones que aporten valor a la comunidad.
+<p align="center">   <strong>Promovemos el trabajo colaborativo, la mejora continua y el desarrollo de soluciones que aporten valor a la comunidad.</strong> </p>
 
 ---
 
