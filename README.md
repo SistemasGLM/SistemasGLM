@@ -1,5 +1,3 @@
-# 🏛️ MUNICIPIO DE GENERAL LA MADRID
-
 <h1 align="center">
   🏛️ MUNICIPIO DE GENERAL LA MADRID
 </h1>
