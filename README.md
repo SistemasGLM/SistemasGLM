@@ -1,6 +1,8 @@
 # 🏛️ MUNICIPIO DE GENERAL LA MADRID
 
-<h3 align="center">   ÁREA DE INFORMÁTICA </h3>
+<h1 align="center">
+  🏛️ MUNICIPIO DE GENERAL LA MADRID
+</h1>
 
 <p align="center">   <strong>Modernización · Innovación · Desarrollo</strong> </p>
 
