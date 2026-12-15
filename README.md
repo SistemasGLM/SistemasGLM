@@ -14,7 +14,9 @@
 
 ---
 
-## 🤝 Modernizando
+<h3 align="center">
+  🤝 Modernizando
+</h3>
 
 Entendemos la tecnología como un puente para acercar el Estado a los vecinos de forma simple y transparente.
 
