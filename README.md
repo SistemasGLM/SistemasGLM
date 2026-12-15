@@ -6,7 +6,11 @@
 
 <p align="center">   Hacia un municipio más ágil, moderno y eficiente. </p>
 
-<p align="center">   <img src="[https://img.shields.io/badge/General_La_Madrid-Buenos_Aires-168443?style=for-the-badge](https://img.shields.io/badge/General_La_Madrid-Buenos_Aires-168443?style=for-the-badge)" />   <img src="[https://img.shields.io/badge/Área-Informática-263238?style=for-the-badge](https://img.shields.io/badge/Área-Informática-263238?style=for-the-badge)" />   <img src="[https://img.shields.io/badge/Sector-Público-168443?style=for-the-badge](https://img.shields.io/badge/Sector-Público-168443?style=for-the-badge)" /> </p>
+<p align="center">
+  <img src="https://img.shields.io/badge/General_La_Madrid-Buenos_Aires-168443?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Área-Informática-263238?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Sector-Público-168443?style=for-the-badge" />
+</p>
 
 ---
 
